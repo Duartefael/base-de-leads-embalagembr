@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765219097231,
+      "tag": "0000_moaning_agent_brand",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765219179674,
+      "tag": "0001_striped_cargill",
+      "breakpoints": true
+    }
+  ]
+}
